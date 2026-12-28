@@ -1,0 +1,10 @@
+---
+title: Blog
+section: blog
+permalink: /blog/
+redirect_from: [/blog/categories/climate]
+---
+<section class="more top"><h1>Blog</h1><p class="intro">Research and argument on West Bengal by students, researchers and practitioners.</p>
+<div class="list">
+{% for p in site.posts %}{% include card.html p=p %}{% endfor %}
+</div></section>

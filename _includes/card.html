@@ -1,0 +1,1 @@
+<a class="item" href="{{ include.p.url | relative_url }}">{% if include.p.image %}<img src="{{ include.p.image }}" alt="" loading="lazy">{% endif %}<span class="topic">{{ include.p.topic }}</span><h3>{{ include.p.title }}</h3><span class="by">{{ include.p.author }}, {{ include.p.date | date: "%B %Y" }}</span></a>

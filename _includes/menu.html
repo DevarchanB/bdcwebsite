@@ -1,0 +1,9 @@
+<div class="site-bar" role="banner"><div class="site-in">
+<a class="site-logo" href="{{ '/' | relative_url }}"><img src="{{ '/images/bdc-logo.png' | relative_url }}" alt="Bengal Development Collective, home" width="172" height="50"></a>
+<div class="site-menu" role="navigation" aria-label="Main">
+<a href="{{ '/atlas/' | relative_url }}"{% if page.section == 'atlas' %} aria-current="page"{% endif %}>Atlas</a>
+<a href="{{ '/blog/' | relative_url }}"{% if page.section == 'blog' or page.layout == 'post' %} aria-current="page"{% endif %}>Blog</a>
+<a href="{{ '/team/' | relative_url }}"{% if page.section == 'team' %} aria-current="page"{% endif %}>Team</a>
+<a href="{{ '/about/' | relative_url }}"{% if page.section == 'about' %} aria-current="page"{% endif %}>About</a>
+<a class="site-join" href="{{ site.community_link }}">Join the community</a>
+</div></div></div>

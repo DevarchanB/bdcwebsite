@@ -1,0 +1,16 @@
+/* The menu and footer. Used by every page, the Atlas included. */
+.site-bar,.site-foot{font:16px/1.5 "Libre Franklin",system-ui,sans-serif}
+.site-bar{background:#fcf4dc}
+.site-in{max-width:1240px;margin:auto;padding:12px 20px;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;justify-content:space-between}
+.site-logo img{display:block;width:172px;height:auto}
+.site-menu{display:flex;flex-wrap:wrap;gap:2px 24px;align-items:center}
+.site-menu a{color:#2b2626;text-decoration:none;padding:9px 0;border-bottom:3px solid transparent}
+.site-menu a:hover,.site-menu a[aria-current]{border-color:#96262c}
+.site-menu a[aria-current]{font-weight:600}
+.site-menu a.site-join{border:2px solid #96262c;border-radius:9px;color:#96262c;padding:7px 14px;font-weight:600}
+.site-menu a.site-join:hover{background:#96262c;color:#fff}
+.site-foot{background:#7d1c23;color:#fff}
+.site-foot .site-in{padding-block:28px}.site-foot p{margin:0}.site-foot a{color:#fff;text-underline-offset:3px}
+.site-foot p+p a{margin-right:16px}
+.site-bar a:focus-visible,.site-foot a:focus-visible{outline:3px solid #2b7077;outline-offset:3px}
+@media(max-width:600px){.site-bar .site-in{position:relative}.site-menu{gap:0 22px;width:100%}.site-logo img{width:140px}.site-menu a.site-join{position:absolute;right:20px;top:15px;padding:5px 11px;font-size:14px}}

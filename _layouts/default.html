@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.url == '/' %}{{ site.title }}{% else %}{{ page.title | strip_html }} | {{ site.title }}{% endif %}</title>
+{% assign about = page.summary | default: site.description %}<meta name="description" content="{{ about | escape }}">
+<meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+<meta property="og:description" content="{{ about | escape }}">
+<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ page.image | default: '/images/share.png' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+{% include testsite.html %}<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="{{ '/images/icon.png' | relative_url }}">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400;0,600;0,800;1,400&display=swap">
+<link rel="stylesheet" href="{{ '/assets/menu.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head><body>
+{% include menu.html %}
+{% capture img %}src="{{ '/images/' | relative_url }}{% endcapture %}{% capture post %}href="{{ '/post/' | relative_url }}{% endcapture %}<main>
+{{ content | replace: 'src="/images/', img | replace: 'href="/post/', post }}
+</main>
+{% include foot.html %}
+</body></html>

@@ -1,0 +1,25 @@
+# Settings for the whole site. Lines that start with # are notes.
+title: Bengal Development Collective
+description: Independent, non-partisan policy research on West Bengal's development.
+email: banglasunchey@gmail.com
+community_link: https://chat.whatsapp.com/FHxkXUUqvKmBrBECGJBwHy
+linkedin: https://www.linkedin.com/company/bengal-development-collective
+twitter: https://twitter.com/bdcdotorg
+instagram: https://instagram.com/bdcdotorg
+facebook: https://m.facebook.com/bdcdotorg/
+
+# Article addresses look like bdc.org.in/post/name-of-article, as they did on Wix.
+permalink: /post/:title
+timezone: Asia/Kolkata
+markdown: kramdown
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}
+  - scope: {path: ""}
+    values: {layout: default}
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-redirect-from
+exclude: [Gemfile, Gemfile.lock, vendor, HANDBOOK.md, ARTICLE-TEMPLATE.md, README.md, tools]
+theme: null

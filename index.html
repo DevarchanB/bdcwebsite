@@ -1,0 +1,16 @@
+---
+title: Bengal Development Collective
+---
+<section class="hero"><div>
+<h1>Once one of India’s richest states. What happened to West Bengal?</h1>
+<p>Bengal Development Collective is an independent, non-partisan think tank on West Bengal’s development. Our Atlas lets you see the evidence for every state and all 23 districts.</p>
+<p class="go"><a class="btn" href="{{ '/atlas/' | relative_url }}">Explore the Atlas</a>
+<a href="{{ '/atlas/' | relative_url }}#districts">See how your district compares</a></p>
+</div><a class="map" href="{{ '/atlas/' | relative_url }}#economy" aria-label="Map of Indian states by income per person, 2023-24. West Bengal ranked 3rd of 19 in 1960-61 and 24th of 33 in 2023-24. Open the Atlas.">{% include map.svg %}</a></section>
+<section class="facts">
+{% for f in site.data.home_facts %}<a href="{{ '/atlas/' | relative_url }}#{{ f.atlas_page }}"{% if f.good == 'yes' %} class="good"{% endif %}><h2>{{ f.name }}</h2><b>{{ f.figure }}</b><span>{{ f.words }}</span></a>
+{% endfor %}</section>
+<section class="more"><h2>Latest articles</h2><div class="list">
+{% for p in site.posts limit:3 %}{% include card.html p=p %}{% endfor %}
+</div><p><a href="{{ '/blog/' | relative_url }}">See all {{ site.posts | size }} articles</a></p></section>
+<section class="join"><div><h2>Work with us</h2><p>If you have an evidence-backed argument about West Bengal’s economy, society or government, we would like to read it. Write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p></div><a class="btn" href="{{ site.community_link }}">Join the community</a></section>
