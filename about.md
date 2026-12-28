@@ -18,7 +18,7 @@ We aim to:
 - make reliable data on West Bengal easier for citizens, journalists and policymakers to use
 - support young researchers writing about Bengal
 
-BDC was founded by Devarchan Banerjee. It brought students, researchers and practitioners together through the Policy Symposium in 2022 and the Bengal Policy Hackathon in 2023.
+BDC was founded by Devarchan Banerjee. It brought students, researchers and practitioners together through the Policy Symposium in 2022 and the Bengal Policy Hackathon in 2023. Along the way we have worked with senior bureaucrats and academics.
 
 We assess every government and party by the same standards of evidence.
 

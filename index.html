@@ -6,7 +6,7 @@ title: Bengal Development Collective
 <p>Bengal Development Collective is an independent, non-partisan think tank on West Bengal’s development. Our Atlas lets you see the evidence for every state and all 23 districts.</p>
 <p class="go"><a class="btn" href="{{ '/atlas/' | relative_url }}">Explore the Atlas</a>
 <a href="{{ '/atlas/' | relative_url }}#districts">See how your district compares</a></p>
-</div><a class="map" href="{{ '/atlas/' | relative_url }}#economy" aria-label="Map of Indian states by income per person, 2023-24. West Bengal ranked 3rd of 19 in 1960-61 and 24th of 33 in 2023-24. Open the Atlas.">{% include map.svg %}</a></section>
+</div><a class="map" href="{{ '/atlas/' | relative_url }}#economy" aria-label="Map of Indian states by income per person, 2023-24. West Bengal ranked 3rd of 19 in 1960-61 and 25th of 34 in 2023-24. Open the Atlas.">{% include map.svg %}</a></section>
 <section class="facts">
 {% for f in site.data.home_facts %}<a href="{{ '/atlas/' | relative_url }}#{{ f.atlas_page }}"{% if f.good == 'yes' %} class="good"{% endif %}><h2>{{ f.name }}</h2><b>{{ f.figure }}</b><span>{{ f.words }}</span></a>
 {% endfor %}</section>
