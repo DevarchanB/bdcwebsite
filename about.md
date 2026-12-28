@@ -18,9 +18,13 @@ We aim to:
 - make reliable data on West Bengal easier for citizens, journalists and policymakers to use
 - support young researchers writing about Bengal
 
-Founded by Devarchan Banerjee, BDC has convened students, researchers and practitioners through the Policy Symposium 2022, with Saïd Business School, University of Oxford, and the Bengal Policy Hackathon 2023, with IIM Calcutta's Public Policy Club.
+BDC was founded by Devarchan Banerjee. It brought students, researchers and practitioners together through the Policy Symposium in 2022 and the Bengal Policy Hackathon in 2023.
 
 We assess every government and party by the same standards of evidence.
+
+## Past partners
+
+**Public Policy Club, IIM Calcutta:** co-host of the Bengal Policy Hackathon 2023.
 
 ## Contact
 
