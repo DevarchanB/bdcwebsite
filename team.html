@@ -5,5 +5,5 @@ permalink: /team/
 ---
 <section class="page"><h1>Team</h1>
 {% for m in site.data.team %}{% if m.group != g %}{% assign g = m.group %}<h2>{{ g }}</h2>{% if m.note %}<p class="by">{{ m.note }}</p>{% endif %}{% endif %}
-<div class="person">{% if m.photo %}<img src="/images/team/{{ m.photo }}" alt="{{ m.name }}" width="150" height="150">{% else %}<span class="nophoto" aria-hidden="true">{% assign w = m.name | split: ' ' %}{% for x in w %}{{ x | slice: 0 }}{% endfor %}</span>{% endif %}<div><h3>{{ m.name }}</h3>{% if m.bio %}<p>{{ m.bio }}</p>{% endif %}{% if m.linkedin %}<p><a href="{{ m.linkedin }}">LinkedIn</a></p>{% endif %}</div></div>
+<div class="person">{% if m.photo %}<img src="/images/team/{{ m.photo }}" alt="{{ m.name }}" width="150" height="150">{% else %}<span class="nophoto" aria-hidden="true">{% assign w = m.name | split: ' ' %}{% for x in w %}{{ x | slice: 0 }}{% endfor %}</span>{% endif %}<div><h3>{{ m.name }}</h3>{% if m.bio %}<p>{{ m.bio }}</p>{% endif %}{% if m.email %}<p>Email: <a href="mailto:{{ m.email }}">{{ m.email }}</a></p>{% endif %}{% if m.linkedin %}<p><a href="{{ m.linkedin }}">LinkedIn</a></p>{% endif %}</div></div>
 {% endfor %}</section>

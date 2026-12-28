@@ -1,9 +1,10 @@
 # One block per person. Copy a block to add someone. Photos go in images/team.
-# Leave out the photo, linkedin or bio line if you do not have one yet.
+# Leave out the photo, linkedin, email or bio line if you do not have one yet.
 - name: Devarchan Banerjee
   group: Founder
   photo: devarchan-banerjee.png
   linkedin: https://www.linkedin.com/in/devarchan-banerjee-2247a3185/
+  email: devarchan@myyahoo.com
   bio: >-
     Devarchan completed his DPhil at the Saïd Business School, University of Oxford. His research looks at how organizational design and strategy create developmental divergences in the Indian States. He brings experience in research, advocacy, and strategy to India and East Africa and was a Rajiv Gandhi Scholar at the University of Cambridge. His key interest is in bringing organizations and strategy to the study of development.
 
