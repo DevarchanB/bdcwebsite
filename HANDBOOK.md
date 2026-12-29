@@ -58,12 +58,22 @@ The home page map is a separate drawing, `_includes/map.svg`. Its figures don't 
 ## Keep these safe
 
 - The GitHub account that holds this site.
-- The account where bdc.org.in is registered. The address has a yearly fee, and the site disappears if it lapses.
+- The Zoho account where bdc.org.in is registered. It is paid until December 2036, and the site disappears if it lapses.
 - A copy of this folder. On GitHub, click **Code**, then **Download ZIP**, every few months.
 
-## The test address
+## How bdc.org.in reaches this site
 
-While the site is at a test address, a hidden line in `_includes/testsite.html` asks search engines not to list it. It switches itself off once bdc.org.in points here.
+These settings are already in place. You only need them if the address stops working.
+
+- **On GitHub:** Settings, then Pages. The custom domain is `bdc.org.in`, with **Enforce HTTPS** ticked. Don't delete the file called `CNAME`, which holds the same setting.
+- **At Zoho (domains.zoho.com):** the domain uses Zoho's nameservers and has these records.
+
+| Hostname | Type | Value |
+| --- | --- | --- |
+| `bdc.org.in` | A | `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153` |
+| `www` | CNAME | `devarchanb.github.io` |
+
+GitHub renews the security certificate by itself.
 
 ## For a developer
 
