@@ -45,6 +45,8 @@ GitHub keeps every earlier version. Open the file and click **History** to see t
 
 If a change doesn't appear after ten minutes, open the **Actions** tab. A red cross means GitHub couldn't rebuild the site, and the old version stays online. The usual cause is a missing quotation mark or `---` line at the top of an article.
 
+If it says **Queued** for more than an hour, GitHub hasn't started yet and your change is safe. Your next saved change should start a new build that includes everything waiting.
+
 ## Update the Atlas
 
 The Atlas is one large page, `atlas/index.html`, with its figures inside it. Changing figures is a job for someone who knows some Python:
